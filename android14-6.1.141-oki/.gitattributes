@@ -1,0 +1,7 @@
+*.c   diff=cpp
+*.h   diff=cpp
+*.dtsi diff=dts
+*.dts  diff=dts
+
+# Preserve imported source and configuration bytes
+* -text

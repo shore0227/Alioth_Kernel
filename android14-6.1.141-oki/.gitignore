@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# Local build artifacts and private instructions
+AGENTS.md
+.env
+.env.*
+*credentials*
+*token*.secret
+*.o
+*.ko
+*.a
+*.so
+*.pyc
+*.cmd
+*.mod
+*.mod.c
+*.orig
+*.rej
+*.d
+__pycache__/
+.build/
+.build-tmp/
+.cache/
+out/
+logs/
+vmlinux
+Image
+System.map
+Module.symvers
+modules.order
+modules.builtin*
+# Prose and historical task records are kept locally
+/common/
+/README
+*.md
+*.rst
+!/README.md
+/Documentation/*
+!/Documentation/devicetree/
+/Documentation/devicetree/*
+!/Documentation/devicetree/bindings/
+certs/signing_key.pem
+certs/signing_key.x509
+certs/x509.genkey
